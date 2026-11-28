@@ -1,0 +1,8 @@
+site_name: Email Deliverability Checklist
+site_url: https://elma-email-deliverability.readthedocs.io/
+repo_url: https://github.com/richexplorer/email-deliverability-checklist
+theme:
+  name: readthedocs
+nav:
+  - Home: index.md
+  - DNS records explained: dns-records.md
