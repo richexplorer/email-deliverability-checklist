@@ -1,5 +1,5 @@
 site_name: Email Deliverability Checklist
-site_url: https://elma-email-deliverability.readthedocs.io/
+site_url: https://elma-email-deliverability-checklist.readthedocs.io/en/latest/
 repo_url: https://github.com/richexplorer/email-deliverability-checklist
 theme:
   name: readthedocs
